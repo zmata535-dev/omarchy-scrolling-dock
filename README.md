@@ -12,4 +12,4 @@ A user-level clone of Omarchy's Quickshell dock, adapted for Hyprland's scrollin
 
 ## Install
 
-Copy these files into `~/.config/omarchy/plugins/zm.dock/`, then enable `zm.dock` in the Omarchy shell. The session button opens the System menu through `omarchy.menu`.
+Copy these files into `~/.config/omarchy/plugins/io.github.zmata535-dev.dock/`, then enable `io.github.zmata535-dev.dock` in the Omarchy shell. The session button opens the System menu through `omarchy.menu`.
